@@ -27,6 +27,7 @@ colores = ["rojo","verde","amarillo","azul"]
 for color in colores:
     print(color)
 
+autos = ["suzuki","chevrolet","chery"]
 
 
 #print(texto_procesado)
